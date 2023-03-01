@@ -1,4 +1,4 @@
-## Installing
+## Downloading files
 - Mouse: download the Allen CCF mouse atlas (all files at http://data.cortexlab.net/allenCCF/)
 (note on where these files came from: they are a re-formatted version of [the original atlas](http://download.alleninstitute.org/informatics-archive/current-release/mouse_ccf/annotation/ccf_2017/), which has been [processed with this script](https://github.com/cortex-lab/allenCCF/blob/master/setup_utils.m))
 
