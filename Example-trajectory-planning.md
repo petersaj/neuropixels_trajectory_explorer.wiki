@@ -67,8 +67,8 @@ To use this coordinate during an experiment, note the probe coordinates in the t
 
 ![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/18.png)
 
-*How to use these numbers:*
-* Probe angle: set your manipulator elevation angle at 61 degrees (relative to 0 = vertical) and polar angle at 61 (relative to 0 = tail-to-nose)
+**How to use these numbers:**
+* Probe angle: set your manipulator elevation angle at 61 degrees (relative to 0 = horizontal) and polar angle at 61 (relative to 0 = tail-to-nose)
 * Probe insertion: these AP/ML coordinates (-3.37 mm AP, -2.59 mm ML) is where you will center your craniotomy, and where you will touch the brain before inserting the probe. Once the probe is touching the brain at this coordinate, insert the probe along the probe-axis to a depth of 3.38 mm
 * Recording top: this is an FYI of the coordinate of the top of the probe
 * Recording tip: this is an FYI coordinate of the tip of the probe
