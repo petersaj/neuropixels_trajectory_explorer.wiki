@@ -23,35 +23,35 @@ On opening, the explorer looks like this:
 
 4. Move the probe to intersect these two areas. One way to do this is: 
 
-   - Press “Sagittal” button in lower left and set the AP coordinates: 
+- Press “Sagittal” button in lower left and set the AP coordinates: 
 
 ![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/8.png)
 
-     - Place top of probe in V1: press down arrow (move probe posterior) until the top of the probe is in V1
+- Place top of probe in V1: press down arrow (move probe posterior) until the top of the probe is in V1
 
 ![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/9.png)
 
-     - Move the probe pitch angle until the tip is in LGN: hold shift and press the up arrow (move probe tip anterior) until the tip is in LGN
+- Move the probe pitch angle until the tip is in LGN: hold shift and press the up arrow (move probe tip anterior) until the tip is in LGN
 
 ![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/10.png)
 
-   - Press “Horizontal” button in lower left and set ML coordinates: 
+- Press “Horizontal” button in lower left and set ML coordinates: 
 
 ![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/11.png) 
 
-     - Place top of probe in V1: press left arrow (move probe left) until the top of the probe is in the center of V1
+- Place top of probe in V1: press left arrow (move probe left) until the top of the probe is in the center of V1
 
 ![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/12.png) 
 
-     - Move the probe polar angle until the tip is in LGN: hold shift and press the right arrow (move probe tip rightwards) until the probe tip is in LGN
+- Move the probe polar angle until the tip is in LGN: hold shift and press the right arrow (move probe tip rightwards) until the probe tip is in LGN
 
 ![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/13.png) 
 
-   - Press “Coronal” button in lower left and set depth coordinate: 
+- Press “Coronal” button in lower left and set depth coordinate: 
 
 ![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/14.png) 
 
-     - Move the top of the probe slightly out of the brain while keeping the tip in LGN (this gives a landmark at the top: the data should have a small region with no spikes, then the first spikes are at the top of V1): hold alt and press the up arrow (move the probe upward in the Z-axis)
+- Move the top of the probe slightly out of the brain while keeping the tip in LGN (this gives a landmark at the top: the data should have a small region with no spikes, then the first spikes are at the top of V1): hold alt and press the up arrow (move the probe upward in the Z-axis)
 
 ![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/15.png) 
 
