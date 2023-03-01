@@ -6,7 +6,7 @@
 
 - Download/clone this repository
 
-### If you have MATLAB
+### Running with MATLAB
 - Download/clone the NPY-matlab repository: https://github.com/kwikteam/npy-matlab
 (this is code to load the formatted CCF atlas)
 
@@ -24,6 +24,6 @@ Rat:
 neuropixels_trajectory_explorer_rat
 ```
 
-### If you don't have MATLAB
+### Running without MATLAB (as standalone application)
 - Run neuropixels_trajectory_explorer_installer.exe (also installs MATLAB runtime environment)
 - The first time the explorer is run, you will be prompted to select the folder where you installed the CCF atlas. Navigate to the folder with the atlas and hit 'ok'.
