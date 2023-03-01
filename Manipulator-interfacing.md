@@ -1,0 +1,15 @@
+### New Scale MPM manipulators
+Interfacing with New Scale MPM requires the "Pathfinder" software running the HTTP server (see documentation from New Scale). This is functional both in simulation mode and with physical manipulators.
+
+To connect with Pathfinder, click Manipulator > New Scale MPM. This requires the New Scale client access DLL (NstMpmClientAccess.dll), and the user will have to give the location of that file the first time this connection is made.
+
+In the dialog box that appears, enter the IP address and port for the Pathfinder HTTP server. If the same computer, IP is localhost, and the default port is 8080 (find this on Pathfinder by: Coordinate Sys > ... > Http server > Port)
+
+Once connected, the probe positions in the trajectory explorer will synchronize with Pathfinder, and the text will turn from red to black when completed.
+
+A new "Probe at brain surface" button will appear at the bottom of the "Probe areas" plot, used to set a DV offset to the probe:
+![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/newscale_buttons.png)
+
+How to use this button: when the probe is touching the brain, press this button to zero the DV coordinate at the brain surface. This calibrates the Pathfinder coordinate relative to skull thickness, since otherwise the uncalibrated coordinates may have the probe over or under the brain when it is actually on the surface.
+
+**Note on scaling:** based on the bregma-lambda distance in Pathfinder, the atlas automatically scales to the size of the individual mouse assuming an template average distance of 4.1mm 
