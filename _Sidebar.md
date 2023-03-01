@@ -6,4 +6,4 @@
 ## Notes on scaling
 
 ## Updates
-[Major change log](https://github.com/petersaj/neuropixels_trajectory_explorer/wiki/Major-change-log)
+### [Major change log](https://github.com/petersaj/neuropixels_trajectory_explorer/wiki/Major-change-log)
