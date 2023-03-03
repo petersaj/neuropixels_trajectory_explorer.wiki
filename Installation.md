@@ -1,5 +1,6 @@
 ## Downloading files
-- Mouse: download the Allen CCF mouse atlas (slightly modified from original - files at https://osf.io/fv7ed/)
+- Mouse: download the Allen CCF mouse atlas from https://osf.io/fv7ed/
+
 (note on where these files came from: they are a re-formatted version of [the original atlas](http://download.alleninstitute.org/informatics-archive/current-release/mouse_ccf/annotation/ccf_2017/), which has been [processed with this script](https://github.com/cortex-lab/allenCCF/blob/master/setup_utils.m))
 
 - Rat: download the Waxholm rat atlas and unzip (https://www.nitrc.org/projects/whs-sd-atlas/)
