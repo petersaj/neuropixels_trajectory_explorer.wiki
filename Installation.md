@@ -7,7 +7,13 @@
 
 - Download/clone this repository
 
-### Running with MATLAB
+The Neuropixels Trajectory Explorer can be run either as a standalone application or through MATLAB:
+
+### Option 1: Running as standalone application
+- Install the software by running neuropixels_trajectory_explorer_installer.exe (also installs MATLAB runtime environment if not already installed)
+- The first time the explorer is run, you will be prompted to select the folder where you installed the CCF atlas. Navigate to the folder with the atlas and hit 'ok'.
+
+### Option 2: Running through MATLAB
 - Download/clone the NPY-matlab repository: https://github.com/kwikteam/npy-matlab
 (this is code to load the formatted CCF atlas)
 
@@ -25,6 +31,4 @@ Rat:
 neuropixels_trajectory_explorer_rat
 ```
 
-### Running without MATLAB (as standalone application)
-- Run neuropixels_trajectory_explorer_installer.exe (also installs MATLAB runtime environment)
-- The first time the explorer is run, you will be prompted to select the folder where you installed the CCF atlas. Navigate to the folder with the atlas and hit 'ok'.
+
