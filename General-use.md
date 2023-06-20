@@ -25,7 +25,7 @@ Menu descriptions:
   - Remove areas: select previously drawn 3D areas to remove 
 - **Display**
   - Trajectory areas: Areas to show in right-hand plot (areas along current probe position or full trajectory)
-  - Region names: display full or abbreviated region names under "probe areas" plot
+  - Region names: display full or abbreviated region names under right-hand areas plot
   - Slice: brain slice between anatomy (greyscale), CCF regions (with CCF-assigned colors), or off
   - Objects: visibility of objects (brain, probe, 3D areas, dark mode)
 - **Manipulator**
