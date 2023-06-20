@@ -33,6 +33,9 @@ Menu descriptions:
 - **Manipulator**
   - New Scale MPM: sync with New Scale MPM manipulator
   - Scientifica Patchstar: sync with Scientifica Patchstar manipulator
+- **Save/load**
+  - Save: save current probe positions (in CCF coordinates)
+  - Load: load previously saved probe positions
 
 #### Atlas
 The atlas can be rotated by clicking and dragging (the slice updates when the mouse is released). The probe can be moved with the arrow keys (+SHIFT: rotation, +ALT: depth).
