@@ -34,6 +34,11 @@ Menu descriptions:
 - **Save/load**
   - Save: save current probe positions (in CCF coordinates)
   - Load: load previously saved probe positions
+  - *NOTE*: file format for save/load to make your own:
+  -- .mat file containing a cell array celled `probe_positions_ccf`
+  -- cell is N probes x 1, each cell contains CCF coordinates in native order (AP,DV,ML) for top/bottom of probe as: `[AP top, AP bottom; DV top, DV bottom; ML top, ML bottom]`
+
+
 
 #### Atlas
 The atlas can be rotated by clicking and dragging (the slice updates when the mouse is released). The probe can be moved with the arrow keys (+SHIFT: rotation, +ALT: depth).
