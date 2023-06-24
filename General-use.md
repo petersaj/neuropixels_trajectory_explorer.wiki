@@ -34,10 +34,10 @@ Menu descriptions:
 - **Save/load**
   - Save: save current probe positions (in CCF coordinates)
   - Load: load previously saved probe positions
-  - *NOTE*: file format for save/load to make your own:
-  -- .mat file containing a cell array celled `probe_positions_ccf`
-  -- cell is N probes x 1, each cell contains CCF coordinates in native order (AP,DV,ML) for top/bottom of probe as: `[AP top, AP bottom; DV top, DV bottom; ML top, ML bottom]`
-
+  -- you can load in a manually created file containing the `probe_positions_ccf` cell array described below
+  - *NOTE*: file format for save/load, this is a .mat file containing:
+  -- [N probes x 1] cell array `probe_positions_ccf`: each cell contains CCF coordinates in native order (AP,DV,ML) for top/bottom of probe as: `[AP top, AP bottom; DV top, DV bottom; ML top, ML bottom]`
+  -- [N probes x 1] cell array `probe_areas`: CCF structure tree entry along 10um increments of the probe (384 entries)
 
 
 #### Atlas
