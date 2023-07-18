@@ -8,6 +8,7 @@ NOTE: SpikeGLX must have the command server enabled, which is turned on in the S
 ![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/recording/spikeglx_server.png)
 
 The recording software will then display the areas from the trajectory explorer whenever they are updated. 
+![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/recording/recording_area_example.png)
 
 In Open Ephys, this is through the Probe Viewer (yellow box/arrow): 
 ![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/recording/open_ephys.png)
