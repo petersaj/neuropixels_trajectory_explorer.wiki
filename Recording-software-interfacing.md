@@ -5,7 +5,7 @@ To connect with either of these programs, select Connect > Recording > OpenEphys
 
 ![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/recording/recording_menu_location.png)
 
-NOTE: SpikeGLX must have the command server enabled, which is turned on in the SpikeGLX console through Options > Command Server Settings
+*Spike GLX NOTE: the command server enabled, which is turned on in the SpikeGLX console through Options > Command Server Settings, as shown here:*
 
 ![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/recording/spikeglx_server.png)
 
@@ -17,6 +17,8 @@ In Open Ephys, this is through the Probe Viewer (yellow box/arrow):
 
 ![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/recording/open_ephys.png)
 
-In SpikeGLX, this is through the Shank Viewer (yellow arrow, red arrow/box), and the raw data traces are colored by area (blue arrows): 
+In SpikeGLX, this is through the Shank Viewer (yellow arrow, red arrow/box), and the raw data traces are colored by area (blue arrows):
+
+*(NOTE - SpikeGLX must be acquiring to display the Graphs window and ShankViewer)*
 
 ![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/recording/spikeglx.png)
