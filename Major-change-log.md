@@ -1,3 +1,4 @@
+- 2023-07-18: Added integration with Open Ephys and SpikeGLX
 - 2023-06-20: Added save/load feature, trajectory area display
 - 2023-02-15: Moved controls to menu, added full New Scale MPM interfacing
 - 2022-09-23: Changed CCF rotation to 5 degrees AP (clarification from IBL paper)
