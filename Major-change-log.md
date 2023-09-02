@@ -1,3 +1,4 @@
+- 2023-09-02: moved bregma AP coordinate anterior 0.4mm based on trajectory plans vs histology offsets
 - 2023-07-18: Added integration with Open Ephys and SpikeGLX
 - 2023-06-20: Added save/load feature, trajectory area display
 - 2023-02-15: Moved controls to menu, added full New Scale MPM interfacing
