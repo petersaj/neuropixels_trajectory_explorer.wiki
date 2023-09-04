@@ -16,7 +16,7 @@ The original CCF scaling is based on a single mouse, rather than an average. To 
 
 The CCF was created just using brains without reference to the skull, so the tilt of the CCF atlas relative to the skull when bregma and lambda are level is arbitrary. To approximate the position of the brain when bregma and lambda are leveled, the CCF atlas has been tilted **5 degrees nose down**.
 
-(based on empirical estimations from the IBL in [this paper](https://www.biorxiv.org/content/10.1101/2022.05.09.491042v3)).
+(based on empirical estimations from the IBL in [this paper](https://www.biorxiv.org/content/10.1101/2022.05.09.491042v4)).
 
 **BREGMA LOCATION**
 
