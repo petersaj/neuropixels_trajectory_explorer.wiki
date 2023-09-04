@@ -20,7 +20,7 @@ The CCF was created just using brains without reference to the skull, so the til
 
 **BREGMA LOCATION**
 
-* AP coordinate: bregma has been approximated in AP coordinate by visually matching the Paxinos atlas slice at AP = 0
+* AP coordinate: bregma has been approximated in AP coordinate by visually matching the Paxinos atlas slice at AP = 0, and was then refined based on empirical offsets between planned and actual trajectories
 
 * ML coordinate: the bregma ML coordinate is the midline (no estimate needed)
 
