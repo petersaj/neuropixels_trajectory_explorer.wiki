@@ -1,3 +1,4 @@
+- 2023-09-05: tilt in AP axis changed from -5 (nose-down) to +5 (nose-up) (previously misunderstood IBL results)
 - 2023-09-02: moved bregma AP coordinate anterior based on empirical planned vs actual offsets (likely to fine-tune in future)
 - 2023-07-18: Added integration with Open Ephys and SpikeGLX
 - 2023-06-20: Added save/load feature, trajectory area display
