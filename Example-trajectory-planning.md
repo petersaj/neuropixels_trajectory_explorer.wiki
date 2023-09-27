@@ -1,23 +1,25 @@
 ### Neuropixels trajectory explorer
 On opening, the explorer looks like this:
 
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/1.png)
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/1.png" width="500">
+
 
 ### Display regions of interest
 1. Turn off the brain slice view (this can get in the way when trying to see 3D structures): Display > Slice > Anatomical (uncheck)
 
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/2.png)
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/2.png" width="500">
 
 2. Add V1: 3D areas > Search areas > enter “primary vis” > select “Primary visual area” and hit “OK”
 
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/3.png)
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/4.png)
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/5.png)
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/6.png)
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/3.png"><br>
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/4.png"><br>
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/5.png"><br>
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/6.png" width="500"><br>
+
 
 3. Add LGN: 3D areas > Search areas > enter “lateral gen” > select “Dorsal part of the lateral geniculate complex”
 
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/7.png)
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/7.png" width="500"><br>
 
 ### Set trajectory
 
@@ -25,41 +27,41 @@ On opening, the explorer looks like this:
 
 - Press “Sagittal” button in lower left and set the AP coordinates: 
 
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/8.png)
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/8.png" width="500"><br>
 
 - Place top of probe in V1: press down arrow (move probe posterior) until the top of the probe is in V1
 
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/9.png)
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/9.png" width="500"><br>
 
 - Move the probe pitch angle until the tip is in LGN: hold shift and press the up arrow (move probe tip anterior) until the tip is in LGN
 
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/10.png)
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/10.png" width="500"><br>
 
 - Press “Horizontal” button in lower left and set ML coordinates: 
 
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/11.png) 
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/11.png" width="500"><br>
 
 - Place top of probe in V1: press left arrow (move probe left) until the top of the probe is in the center of V1
 
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/12.png) 
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/12.png" width="500"><br>
 
 - Move the probe polar angle until the tip is in LGN: hold shift and press the right arrow (move probe tip rightwards) until the probe tip is in LGN
 
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/13.png) 
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/13.png" width="500"><br>
 
 - Press “Coronal” button in lower left and set depth coordinate: 
 
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/14.png) 
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/14.png" width="500"><br>
 
 - Move the top of the probe slightly out of the brain while keeping the tip in LGN (this gives a landmark at the top: the data should have a small region with no spikes, then the first spikes are at the top of V1): hold alt and press the up arrow (move the probe upward in the Z-axis)
 
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/15.png) 
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/15.png" width="500"><br>
 
 Your final trajectory goes through all layers of primary visual cortex (~0.5-1.4mm) and the LGN (~3-3.5mm). To see the names displayed in full, go to Display > Region names > Full: 
 
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/16.png)
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/16.png" width="500"><br>
 
-![](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/17.png)
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/example_trajectory/17.png" width="500"><br>
  
 ### Using the trajectory
 
