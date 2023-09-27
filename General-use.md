@@ -52,7 +52,9 @@ The coordinates of the probe are displayed above the atlas relative to **bregma 
 ![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/coords_cartoon.png)
 
 The *Probe insertion* coordinate is the point at which the probe is inserted into the brain. The *Recording top/tip* are the coordinates for the top and tip of the recording sites. The *Probe insertion* does not change with depth (the insertion point is the same, regardless of how deep the probe is), while the *Recording top/top* change with depth (since these are the coordinates for the active sites), as illustrated here:
+<br>
 <img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/probe_coords_1.png" width="500">
+<br>
 <img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/probe_coords_2.png" width="500">
 
 
