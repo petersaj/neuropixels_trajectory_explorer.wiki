@@ -1,4 +1,3 @@
-## Downloading files
 ### Downloads (atlas and Neuropixels Trajectory Explorer)
 - Mouse: download the Allen CCF mouse atlas from https://osf.io/fv7ed/ * 
 
