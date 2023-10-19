@@ -20,6 +20,8 @@ The Neuropixels Trajectory Explorer can be run either as a standalone applicatio
 - Add to MATLAB path: the folders with the atlas, the NPY-matlab repository, and this repository
 (File > Set Path > Add with subfolders... > select the downloaded folder (have to do this for each folder separately), then hit 'Save' and 'Close')
 
+- The MATLAB [Statistics toolbox](https://uk.mathworks.com/products/statistics.html) and [Image Processing toolbox](https://uk.mathworks.com/products/image.html) are required to run the Neuropixels Trajectory Explorer: install these if not already installed
+
 - Run the command in MATLAB:
 
 Mouse:
