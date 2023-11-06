@@ -12,10 +12,11 @@ Select probe (if more than one): click on probe, selected is blue
 Menu descriptions:
 - **Probe controls**
   - Display controls: pop up box with probe controls
+  - Add probe: add a new probe
+  - Remove selected probe: remove selected probe (unless only 1 probe)
   - Set entry: move probe to specific entry coordinates
   - Set endpoint: move probe to specific endpoint coordinates (NOTE: this uses the roughly approximated bregma DV position)
-  - Add probe: add a new probe
-  - Remove probe: remove selected probe (unless only 1 probe)
+  - Probe properties: set probe properties (NOTE: only recording slot at the moment)
 - **Brain scaling**
   - Set bregma-lambda distance: set to rescale brain (relative to standard average 4.1 mm)
 - **3D areas**
