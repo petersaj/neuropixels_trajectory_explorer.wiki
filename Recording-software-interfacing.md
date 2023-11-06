@@ -2,7 +2,7 @@
 Areas along the probes in the trajectory explorer can be sent for display to Open Ephys and SpikeGLX.
 
 To set or change which recording slots each probe is plugged into, select Probe controls > Probe properties and set "Recording slot" for each probe
-![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/recording/recording_menu_location.png)
+<img src="https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/recording/probe_properties.png" width="300">
 
 To connect with either of these programs, select Connect > Recording > OpenEphys/SpikeGLX
 
