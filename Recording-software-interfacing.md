@@ -1,6 +1,9 @@
 ### Sending brain area labels to recording software
 Areas along the probes in the trajectory explorer can be sent for display to Open Ephys and SpikeGLX.
 
+To set or change which recording slots each probe is plugged into, select Probe controls > Probe properties and set "Recording slot" for each probe
+![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/recording/recording_menu_location.png)
+
 To connect with either of these programs, select Connect > Recording > OpenEphys/SpikeGLX
 
 ![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/recording/recording_menu_location.png)
