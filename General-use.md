@@ -38,7 +38,7 @@ Menu descriptions:
     - you can load in a manually created file containing the `probe_positions_ccf` cell array described below
   - *NOTE*: file format for save/load, this is a .mat file containing:
     - [N probes x 1] cell array `probe_positions_ccf`: each cell contains CCF coordinates in native order (AP,DV,ML) for top/bottom of probe as: `[AP top, AP bottom; DV top, DV bottom; ML top, ML bottom]`
-    - [N probes x 1] cell array `probe_areas`: CCF structure tree entry for each area the probe passes through, with depth added as `probe_depth` (e.g. the areas on probe 2 is `probe_areas{2}`, the info for the first area on probe 2 is `probe_areas{2}(1,:)`, and the depth along the probe for that area is `probe areas{2}.probe_depth(1,:)`). 
+    - [N probes x 1] cell array `probe_areas`: CCF structure tree entry for each area along the probe trajectory, with distance from tip added as `probe_tip_distance` (e.g. the areas on probe 2 is `probe_areas{2}`, the info for the first area on probe 2 is `probe_areas{2}(1,:)`, and the distance from the probe tip for that area is `probe areas{2}.probe_tip_distance(1,:)`). All areas along the trajectory are saved, with negative numbers being past the probe tip (e.g. -0.5 is not possible to record), positive numbers are towards the probe circuit board (e.g. 3.84 is the top of the bank, 10.0 is where the probe meets the circuit board).
 
 
 #### Atlas
