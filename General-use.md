@@ -16,7 +16,6 @@ Menu descriptions:
   - Remove selected probe: remove selected probe (unless only 1 probe)
   - Set entry: move probe to specific entry coordinates
   - Set endpoint: move probe to specific endpoint coordinates (NOTE: this uses the roughly approximated bregma DV position)
-  - Probe properties: set probe properties (NOTE: only recording slot at the moment)
 - **Brain scaling**
   - Set bregma-lambda distance: set to rescale brain (relative to standard average 4.1 mm)
 - **3D areas**
@@ -29,17 +28,20 @@ Menu descriptions:
   - Region names: display full or abbreviated region names under right-hand areas plot
   - Slice: brain slice between anatomy (greyscale), CCF regions (with CCF-assigned colors), or off
   - Objects: visibility of objects (brain, probe, 3D areas, dark mode)
-- **Manipulator**
-  - New Scale MPM: sync with New Scale MPM manipulator
-  - Scientifica Patchstar: sync with Scientifica Patchstar manipulator
+- **Connect**
+  - **Manipulator**
+    - New Scale MPM: sync with New Scale MPM manipulator
+    - Scientifica Patchstar: sync with Scientifica Patchstar manipulator
+  - **Recording**
+    - OpenEphys: send probe areas to OpenEphys
+    - SpikeGLX: send probe areas to SpikeGLX
+    - Set recording slot: set recording slot for each probe (if not in order, e.g. probe 1 in slot 1)
 - **Save/load**
   - Save: save current probe positions (in CCF coordinates)
   - Load: load previously saved probe positions
-    - you can load in a manually created file containing the `probe_positions_ccf` cell array described below
   - *NOTE*: file format for save/load, this is a .mat file containing:
-    - [N probes x 1] cell array `probe_positions_ccf`: each cell contains CCF coordinates in native order (AP,DV,ML) for top/bottom of probe as: `[AP top, AP bottom; DV top, DV bottom; ML top, ML bottom]`
-    - [N probes x 1] cell array `probe_areas`: CCF structure tree entry for each area along the probe trajectory, with distance from tip added as `probe_tip_distance` (e.g. the areas on probe 2 is `probe_areas{2}`, the info for the first area on probe 2 is `probe_areas{2}(1,:)`, and the distance from the probe tip for that area is `probe areas{2}.probe_tip_distance(1,:)`). All areas along the trajectory are saved, with negative numbers being past the probe tip (e.g. -0.5 is not possible to record), positive numbers are towards the probe circuit board (e.g. 3.84 is the top of the bank, 10.0 is where the probe meets the circuit board).
-
+    - `probe_positions_ccf`: [N probes x 1] cell array, the cell for each probe is [3 x 2 x N shanks] with CCF coordinates as [AP(start,end);DV(start,end);ML(start,end)] x N shanks
+    - `probe_areas`: [N probes x 1] cell array `probe_areas`: CCF structure tree entry for each area along the probe trajectory, with distance from brain surface as `probe_areas{x}.probe_depth`, and probe shank as `probe_areas{x}.probe_shank`
 
 #### Atlas
 The atlas can be rotated by clicking and dragging (the slice updates when the mouse is released). The probe can be moved with the arrow keys (+SHIFT: rotation, +ALT: depth).
