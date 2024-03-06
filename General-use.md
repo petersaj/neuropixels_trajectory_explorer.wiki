@@ -7,6 +7,7 @@ A video demo of usage (from the [UCL Neuropixels 2021 course](https://www.ucl.ac
 Moving the probe: arrow keys
 Insert/retract the probe: alt + arrow keys
 Move probe tip independent from top (changes probe angle): shift + arrow keys
+Rotate the probe: ctrl + arrow keys
 Select probe (if more than one): click on probe, selected is blue
 
 Menu descriptions:
@@ -44,7 +45,7 @@ Menu descriptions:
     - `probe_areas`: [N probes x 1] cell array `probe_areas`: CCF structure tree entry for each area along the probe trajectory, with distance from brain surface as `probe_areas{x}.probe_depth`, and probe shank as `probe_areas{x}.probe_shank`
 
 #### Atlas
-The atlas can be rotated by clicking and dragging (the slice updates when the mouse is released). The probe can be moved with the arrow keys (+SHIFT: rotation, +ALT: depth).
+The atlas can be rotated by clicking and dragging (the slice updates when the mouse is released). The probe can be moved with the arrow keys (+SHIFT: rotation, +ALT: depth, +CTRL: rotation).
 
 #### Probe areas
 These are the regions that the probe (blue line) is passing through
