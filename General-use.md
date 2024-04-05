@@ -46,8 +46,9 @@ Menu descriptions:
 
 #### Moving the probe
 The probe can be moved with the arrow keys (+SHIFT: probe tip - changes rotation, +ALT: depth, +CTRL: rotation).
-Note that holding SHIFT+arrow keys changes the AP/ML position of the *probe tip* independently from the rest of the probe, which effectively changes the angle. This allows the user to precisely position both the top (arrow keys) and bottom (shift+arrow keys) of the probe.
-![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/nte_control_diagram.PNG)
+Note that holding SHIFT+arrow keys changes the AP/ML position of the *probe tip* independently from the rest of the probe, which effectively changes the angle. This allows the user to precisely position both the top (arrow keys) and bottom (shift+arrow keys) of the probe:
+
+![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/nte_control_diagram.png)
 
 #### Atlas
 The atlas can be rotated by clicking and dragging (the slice updates when the mouse is released). 
