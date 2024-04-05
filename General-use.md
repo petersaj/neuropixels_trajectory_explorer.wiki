@@ -44,8 +44,13 @@ Menu descriptions:
     - `probe_positions_ccf`: [N probes x 1] cell array, the cell for each probe is [3 x 2 x N shanks] with CCF coordinates as [AP(start,end);DV(start,end);ML(start,end)] x N shanks
     - `probe_areas`: [N probes x 1] cell array `probe_areas`: CCF structure tree entry for each area along the probe trajectory, with distance from brain surface as `probe_areas{x}.probe_depth`, and probe shank as `probe_areas{x}.probe_shank`
 
+#### Moving the probe
+The probe can be moved with the arrow keys (+SHIFT: probe tip - changes rotation, +ALT: depth, +CTRL: rotation).
+Note that holding SHIFT+arrow keys changes the AP/ML position of the *probe tip* independently from the rest of the probe, which effectively changes the angle. This allows the user to precisely position both the top (arrow keys) and bottom (shift+arrow keys) of the probe.
+![image](https://github.com/petersaj/neuropixels_trajectory_explorer/blob/main/wiki/nte_control_diagram.PNG)
+
 #### Atlas
-The atlas can be rotated by clicking and dragging (the slice updates when the mouse is released). The probe can be moved with the arrow keys (+SHIFT: rotation, +ALT: depth, +CTRL: rotation).
+The atlas can be rotated by clicking and dragging (the slice updates when the mouse is released). 
 
 #### Probe areas
 These are the regions that the probe (blue line) is passing through
