@@ -13,7 +13,7 @@ Select probe (if more than one): click on probe, selected is blue
 Menu descriptions:
 - **Probe controls**
   - Display controls: pop up box with probe controls
-  - Add probe: add a new probe
+  - Add probe: add a new probe (select probe type)
   - Remove selected probe: remove selected probe (unless only 1 probe)
   - Set entry: move probe to specific entry coordinates
   - Set endpoint: move probe to specific endpoint coordinates (NOTE: this uses the roughly approximated bregma DV position)
