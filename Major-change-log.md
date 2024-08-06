@@ -1,4 +1,4 @@
-- 2024-08-06: Restored prior change that was lost: saved area location now saved as 'tip distance' = distance from shank tip
+- 2024-08-06: Restored prior change that was lost: saved area location now saved as `probe_areas{# probe}.tip_distance` = distance from shank tip
 - 2024-03-06: Added Neuropixels 2.0 capability, overhauled some internal architecture
 - 2024-02-01: Probe area save: changed values from depth to distance from tip, save all areas along trajectory
 - 2023-09-05: tilt in AP axis changed from -5 (nose-down) to +5 (nose-up) (previously misunderstood IBL results)
