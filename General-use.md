@@ -42,7 +42,7 @@ Menu descriptions:
   - Load: load previously saved probe positions
   - *NOTE*: file format for save/load, this is a .mat file containing:
     - `probe_positions_ccf`: [N probes x 1] cell array, the cell for each probe is [3 x 2 x N shanks] with CCF coordinates as [AP(start,end);DV(start,end);ML(start,end)] x N shanks
-    - `probe_areas`: [N probes x 1] cell array `probe_areas`: CCF structure tree entry for each area along the probe trajectory, with distance from brain surface as `probe_areas{x}.probe_depth`, and probe shank as `probe_areas{x}.probe_shank`
+    - `probe_areas`: [N probes x 1] cell array `probe_areas`: CCF structure tree entry for each area along the probe trajectory, with distance of area borders from shank tip in `probe_areas{x}.tip_distance`, and probe shank number as `probe_areas{x}.probe_shank`
 
 #### Moving the probe
 The probe can be moved with the arrow keys (+SHIFT: probe tip - changes rotation, +ALT: depth, +CTRL: rotation).
