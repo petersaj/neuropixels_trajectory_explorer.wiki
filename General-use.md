@@ -14,6 +14,8 @@ Menu descriptions:
 - **Probe controls**
   - Display controls: pop up box with probe controls
   - Add probe: add a new probe (select probe type)
+    - Neuropixels: select 1.0 (1 shank) or 2.0 (4-shank)
+    - Cambridge Neurotech: load JSON file containing geometry for your probe (e.g. from [this database](https://github.com/SpikeInterface/probeinterface_library/tree/main/cambridgeneurotech))
   - Remove selected probe: remove selected probe (unless only 1 probe)
   - Set entry: move probe to specific entry coordinates
   - Set endpoint: move probe to specific endpoint coordinates (NOTE: this uses the roughly approximated bregma DV position)
