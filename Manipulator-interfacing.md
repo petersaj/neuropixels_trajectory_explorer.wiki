@@ -1,4 +1,10 @@
-### New Scale MPM manipulators
+## New Scale MPM manipulators
+
+### Setting up Neuropixels Trajectory Explorer-MPM connection
+1. Download and set up the Neuropixels Trajectory Explorer from the [installation guide](https://github.com/petersaj/neuropixels_trajectory_explorer/wiki/Installation)
+2. Download and install New Scale's [Pathfinder software](https://newscaletech.com/download-mpm-cad-files-software-user-guides/#pathway) (requires creating login)
+
+
 Interfacing with New Scale MPM requires the "Pathfinder" software running the HTTP server (see documentation from New Scale). This is functional both in simulation mode and with physical manipulators.
 
 To connect with Pathfinder, click Manipulator > New Scale MPM.
