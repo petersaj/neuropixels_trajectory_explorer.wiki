@@ -1,3 +1,4 @@
+- 2026-12-01: Changed nose-up tilt from 5 to 5.82 degrees to match level bregma-lambda better (thanks Julie Fabre!)
 - 2024-08-06: Restored prior change that was lost: saved area location now saved as `probe_areas{# probe}.tip_distance` = distance from shank tip
 - 2024-03-06: Added Neuropixels 2.0 capability, overhauled some internal architecture
 - 2024-02-01: Probe area save: changed values from depth to distance from tip, save all areas along trajectory
